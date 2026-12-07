@@ -30,7 +30,7 @@ Without an email address, visitors can copy a message draft and share it on Link
 
 - **Profile, navigation, projects, skills and achievements** are defined in `lib/content.ts`. Each project has a source-grounded workflow, contribution statement and evidence links.
 - **Project screenshots** are optimized copies from the original Privora and SpendSmart repositories. Log Sentinel links to the team’s sample report. ChronoNet links to its architecture figure and dashboard commit.
-- **The resume** is a one-page PDF assembled from the supplied profile and verified projects. Edit `scripts/resume.html` and print to A4 PDF with browser headers and footers disabled, or replace `public/Shweta-Gore-Resume.pdf` with an approved document.
+- **The resume** is Shweta’s original PDF. Both download buttons use `public/Shweta-Gore-Resume.pdf`. Replace that file when Shweta supplies an updated resume.
 - **The portrait** is stored at `public/shweta-gore.jpg`. The photo is served responsively through Next Image.
 - **Availability** is set in `app/page.tsx`. Update the displayed status when availability changes.
 - **Technical notes** are authored in `lib/articles.ts`. Each entry automatically gets a searchable listing and an article route. Published entries appear in the sitemap. The starter article is labelled as a sample and excluded from indexing.
