@@ -897,12 +897,11 @@ kbd {
 }
 .jump-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
 }
 .jump-card,
-.panel,
-.notebook {
+.panel {
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 8px;
@@ -1051,8 +1050,7 @@ kbd {
 .subhead svg {
   color: var(--blue);
 }
-.architecture > p,
-.section-description {
+.architecture > p {
   font-size: 0.9rem;
 }
 .flow {
@@ -1183,8 +1181,7 @@ kbd {
 .panel > strong {
   font-size: 0.92rem;
 }
-.repo-list,
-.notebook-list {
+.repo-list {
   display: grid;
   gap: 12px;
 }
@@ -1247,68 +1244,7 @@ kbd {
 .content-grid .text-link {
   margin-top: 15px;
 }
-/* Notebook, writing and contact */
-.notebook {
-  margin-bottom: 2px;
-}
-.notebook summary {
-  list-style: none;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 15px 18px;
-  cursor: pointer;
-}
-.notebook summary::-webkit-details-marker {
-  display: none;
-}
-.notebook summary > svg:first-child {
-  color: var(--blue);
-}
-.notebook summary > svg:last-child {
-  color: var(--faint);
-  margin-left: auto;
-  transition: transform 0.18s;
-}
-.notebook[open] summary > svg:last-child {
-  transform: rotate(180deg);
-}
-.notebook summary strong {
-  font-weight: 550;
-  font-size: 0.91rem;
-}
-.notebook summary small {
-  display: block;
-  font: 500 0.74rem/1.6 var(--mono);
-  color: var(--blue);
-}
-.notebook.verified summary strong {
-  font: 600 1.15rem/1.4 var(--font-display);
-}
-.notebook-list {
-  margin-top: 18px;
-}
-.record-body {
-  padding: 20px;
-  border-top: 1px solid var(--line);
-  max-width: 880px;
-}
-.record-body > p {
-  margin-bottom: 20px;
-}
-.record-body h3,
-.record-body dt {
-  font-size: 1rem;
-  font-weight: 600;
-  margin: 14px 0 3px;
-}
-.record-body dd {
-  margin: 0;
-  color: var(--muted);
-}
-.record-body .text-link {
-  margin-top: 18px;
-}
+/* Writing and contact */
 .writing-controls {
   display: flex;
   gap: 12px;
@@ -1762,9 +1698,6 @@ code em {
   .project-copy {
     padding: 15px;
   }
-  .jump-grid {
-    grid-template-columns: 1fr 1fr;
-  }
 }
 @media (max-width: 800px) {
   :root {
@@ -2024,17 +1957,6 @@ code em {
   }
   .education .tile-icon svg {
     width: 18px;
-  }
-  .notebook summary {
-    gap: 8px;
-    padding: 13px;
-  }
-  .notebook summary strong {
-    font-size: 0.84rem;
-  }
-  .notebook summary .mini-tag {
-    font-size: 0.65rem;
-    padding: 3px 5px;
   }
   .flow {
     align-items: stretch;

@@ -6,7 +6,6 @@ import { useEffect, useRef, useState } from "react";
 import {
   LayoutDashboard,
   FolderKanban,
-  FlaskConical,
   Layers3,
   BookOpen,
   UserRound,
@@ -43,7 +42,6 @@ const Terminal = dynamic(
 const icons = [
   LayoutDashboard,
   FolderKanban,
-  FlaskConical,
   Layers3,
   BookOpen,
   UserRound,

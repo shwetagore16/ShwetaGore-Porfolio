@@ -33,7 +33,6 @@ Without an email address, visitors can copy a message draft and share it on Link
 - **The resume** is a one-page PDF assembled from the supplied profile and verified projects. Edit `scripts/resume.html` and print to A4 PDF with browser headers and footers disabled, or replace `public/Shweta-Gore-Resume.pdf` with an approved document.
 - **The portrait** is stored at `public/shweta-gore.jpg`. The photo is served responsively through Next Image.
 - **Availability** is set in `app/page.tsx`. Update the displayed status when availability changes.
-- **Lab entries** use native expandable sections in `components/explorers.tsx`. The documented ChronoNet recovery case cites the team project. The nine practicals are visibly labelled templates. Add authorized scope, tools, methodology, observations, findings, mitigation and redacted artifacts before publishing a completed practical.
 - **Technical notes** are authored in `lib/articles.ts`. Each entry automatically gets a searchable listing and an article route. Published entries appear in the sitemap. The starter article is labelled as a sample and excluded from indexing.
 - **GitHub content** is a curated repository snapshot. Edit `app/github/page.tsx` when featured repositories change. Visiting the site makes no GitHub API requests.
 

@@ -3,7 +3,6 @@ import Link from "next/link";
 import {
   ArrowUpRight,
   Braces,
-  CodeXml,
   Download,
   FileUser,
   FolderKanban,
@@ -146,12 +145,6 @@ export default function Overview() {
               name: "Technical skills",
               desc: "Explore tools by discipline.",
               href: "/skills",
-            },
-            {
-              Icon: CodeXml,
-              name: "Security research",
-              desc: "Browse the technical lab notebook.",
-              href: "/lab",
             },
             {
               Icon: FileUser,

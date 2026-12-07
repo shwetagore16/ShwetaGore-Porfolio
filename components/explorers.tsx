@@ -16,7 +16,6 @@ import {
 } from "lucide-react";
 import {
   articleCategories,
-  labTopics,
   projects,
   skills,
   type Project,
@@ -127,123 +126,6 @@ export function SkillExplorer() {
           );
         })}
       </div>
-    </>
-  );
-}
-
-const labFields = [
-  ["Objective", "Define the question and scope."],
-  ["Lab environment", "Record the authorized environment and its constraints."],
-  ["Tools and technologies", "List the tools and versions used."],
-  ["Methodology", "Describe the completed procedure and controls."],
-  ["Observations", "Attach redacted output, diagrams or screenshots."],
-  ["Findings", "Summarize what the observed evidence supports."],
-  [
-    "Mitigation and lessons learned",
-    "Record fixes, follow-up checks and remaining questions.",
-  ],
-];
-export function LabNotebook() {
-  const [filter, setFilter] = useState("All entries");
-  return (
-    <>
-      <Filters
-        values={["All entries", "Project record", "Templates"]}
-        active={filter}
-        setActive={setFilter}
-        label="Filter notebook entries"
-      />
-      {filter !== "Templates" && (
-        <details className="notebook verified">
-          <summary>
-            <span className="tile-icon">
-              <GitBranch size={20} />
-            </span>
-            <span>
-              <small>Project record · Secure coding</small>
-              <strong>Selecting a valid recovery checkpoint</strong>
-            </span>
-            <ChevronDown size={17} />
-          </summary>
-          <div className="record-body">
-            <p>
-              This entry summarizes the ChronoNet team’s documented recovery
-              fix. The source does not identify the individual who made this
-              fix.
-            </p>
-            {[
-              [
-                "Objective",
-                "Prevent a workload restore from choosing an unrelated object.",
-              ],
-              [
-                "Lab environment",
-                "ChronoNet’s EC2 Spot migration workflow and S3 checkpoint storage.",
-              ],
-              [
-                "Tools and technologies",
-                "Amazon EC2, Amazon S3 and the project’s recovery code.",
-              ],
-              [
-                "Methodology",
-                "The project’s migration audit examined how recovery selected an object from the checkpoint prefix.",
-              ],
-              [
-                "Observations",
-                "The prefix could contain files other than checkpoints.",
-              ],
-              [
-                "Findings",
-                "Selecting a non-checkpoint artifact could break recovery.",
-              ],
-              [
-                "Mitigation and lessons learned",
-                "The team filtered candidates to JSON checkpoint keys. A shared storage location alone was insufficient to identify a restorable artifact.",
-              ],
-            ].map(([k, v]) => (
-              <div key={k}>
-                <h3>{k}</h3>
-                <p>{v}</p>
-              </div>
-            ))}
-            <Link href="/projects/chrononet" className="text-link">
-              ChronoNet case study <ArrowUpRight size={14} />
-            </Link>
-          </div>
-        </details>
-      )}
-      {filter !== "Project record" && (
-        <>
-          <h2 className="block-title">Practical templates</h2>
-          <p className="section-description">
-            These are notebook outlines. Completed run records and observations
-            have yet to be added.
-          </p>
-          <div className="notebook-list">
-            {labTopics.map(([name, prompt]) => (
-              <details key={name} className="notebook">
-                <summary>
-                  <FileText size={17} />
-                  <strong>{name}</strong>
-                  <span className="mini-tag">Template</span>
-                  <ChevronDown size={16} />
-                </summary>
-                <div className="record-body">
-                  <p>{prompt}</p>
-                  <dl>
-                    {labFields.map(([field, text]) => (
-                      <div key={field}>
-                        <dt>{field}</dt>
-                        <dd>{text}</dd>
-                      </div>
-                    ))}
-                  </dl>
-                </div>
-              </details>
-            ))}
-          </div>
-        </>
-      )}
     </>
   );
 }

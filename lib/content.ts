@@ -293,45 +293,6 @@ export const achievements = [
   },
 ];
 
-export const labTopics = [
-  [
-    "Nmap network reconnaissance",
-    "Document the inventory of an authorized network and reconcile expected services with observed exposure.",
-  ],
-  [
-    "Vulnerability scanning",
-    "Record a defensive inventory review, scanner limitations and remediation decisions.",
-  ],
-  [
-    "Firewall configuration",
-    "Compare intended access policy with observed allowed and denied traffic.",
-  ],
-  [
-    "Password security",
-    "Document password storage, salting and defensive policy choices using synthetic credentials.",
-  ],
-  [
-    "OpenSSL encryption",
-    "Record a local encryption and decryption exercise with non-sensitive sample data.",
-  ],
-  [
-    "Snort intrusion detection",
-    "Review how a sensor classifies recorded traffic and document false positives.",
-  ],
-  [
-    "OWASP ZAP testing",
-    "Review passive findings from an authorized web application and record defensive fixes.",
-  ],
-  [
-    "Secure coding",
-    "Document an input-validation or output-encoding improvement with a regression check.",
-  ],
-  [
-    "Cryptography experiments",
-    "Explore how changes to sample input affect a cryptographic hash.",
-  ],
-] as const;
-
 export const articleCategories = [
   "Cybersecurity",
   "Networking",
@@ -345,7 +306,6 @@ export const articleCategories = [
 export const pages = [
   { href: "/", title: "Overview", group: "Workspace" },
   { href: "/projects", title: "Projects", group: "Workspace" },
-  { href: "/lab", title: "Security lab", group: "Workspace" },
   { href: "/skills", title: "Skills & stack", group: "Workspace" },
   { href: "/writing", title: "Technical notes", group: "Workspace" },
   { href: "/about", title: "About me", group: "Profile" },
