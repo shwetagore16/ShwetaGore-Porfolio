@@ -82,7 +82,7 @@ export default function Overview() {
         {[
           {
             Icon: FolderKanban,
-            value: "04",
+            value: String(projects.length).padStart(2, "0"),
             label: "Featured projects",
             href: "/projects",
           },

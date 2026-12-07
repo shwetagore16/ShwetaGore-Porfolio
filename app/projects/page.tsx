@@ -3,7 +3,7 @@ import { ProjectExplorer } from "@/components/explorers";
 export const metadata = {
   title: "Projects",
   description:
-    "Explore four engineering project case studies, verified source code and interactive workflows.",
+    "Explore engineering project case studies, source code and interactive architecture diagrams.",
 };
 export default function Projects() {
   return (
@@ -11,7 +11,7 @@ export default function Projects() {
       <PageIntro
         eyebrow="Project index"
         title="Featured projects"
-        description="Engineering case studies across security, software, blockchain and cloud infrastructure."
+        description="Engineering case studies across cybersecurity, AI governance, software, blockchain and cloud infrastructure."
       />
       <ProjectExplorer />
     </div>

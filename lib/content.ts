@@ -83,6 +83,52 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "sovereign-multi-agent-oversight",
+    title: "Sovereign Multi-Agent Oversight",
+    category: "AI governance",
+    description:
+      "A policy gateway for AI agents that checks tool requests, records decisions and flags changes in agent behavior.",
+    tools: ["Python", "Open Policy Agent", "NATS", "PostgreSQL", "Ed25519", "NetworkX"],
+    problem:
+      "An agent may have access to a tool and still lack permission to use it for a particular task. When several agents collaborate, an operator also needs a record of who requested each action and why it was allowed.",
+    solution:
+      "PolicyIQ compiles governance rules into Rego policies. The PRUTL gateway verifies agent identity and evaluates requests against those policies. KALKI consumes decision events to track changes in behavior across agents.",
+    contribution:
+      "I implemented PRUTL’s identity registry and token handling, integrated the gateway with Open Policy Agent, and added audit logging, NATS event publishing and rate limiting.",
+    challenge:
+      "If the policy service goes offline, the gateway loses the information it needs to authorize an action. PRUTL denies the request in that case. For later review, each audit record includes a hash linking it to the preceding record.",
+    architectureLabel: "From policy to oversight",
+    steps: [
+      {
+        title: "Compile policy",
+        text: "PolicyIQ extracts clauses from governance documents and packages the resulting Rego rules for Open Policy Agent.",
+      },
+      {
+        title: "Check a request",
+        text: "PRUTL verifies the agent’s proof of possession and asks Open Policy Agent to evaluate the requested action.",
+      },
+      {
+        title: "Record the decision",
+        text: "PRUTL writes a hash-linked audit record and publishes a decision event over NATS.",
+      },
+      {
+        title: "Monitor behavior",
+        text: "KALKI consumes the events, updates agent risk scores and uses a graph of agent interactions to look for coordinated behavior.",
+      },
+    ],
+    repo: profile.github + "/sovereign-multi-agent-oversight",
+    evidence: [
+      {
+        name: "My PRUTL implementation",
+        url: profile.github + "/sovereign-multi-agent-oversight/commit/7ab5b01d55d7804cbaf859716eaec28c1617db66",
+      },
+      {
+        name: "Architecture and authorization flow",
+        url: profile.github + "/sovereign-multi-agent-oversight/blob/main/docs/architecture/overview.md",
+      },
+    ],
+  },
+  {
     slug: "privora",
     title: "Privora",
     category: "Blockchain",

@@ -1,6 +1,6 @@
 # Shweta Gore’s engineering portfolio
 
-A responsive Next.js App Router portfolio with locally served Inter and Space Grotesk, Shweta’s supplied portrait and four source-linked engineering case studies.
+A responsive Next.js App Router portfolio with locally served Inter and Space Grotesk, Shweta’s supplied portrait and source-linked engineering case studies.
 
 ## Run locally
 

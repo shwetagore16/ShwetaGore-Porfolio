@@ -9,6 +9,7 @@ import {
   Layers3,
   Cpu,
   Wallet,
+  Network,
   Trophy,
 } from "lucide-react";
 import { profile, type Project } from "@/lib/content";
@@ -89,6 +90,7 @@ export function ProjectCard({
   const Icon =
     {
       "log-sentinel": ShieldCheck,
+      "sovereign-multi-agent-oversight": Network,
       privora: Layers3,
       spendsmart: Wallet,
       chrononet: Cpu,

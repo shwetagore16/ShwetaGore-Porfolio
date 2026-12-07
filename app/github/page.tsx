@@ -8,6 +8,12 @@ export const metadata = {
 };
 const repositories = [
   {
+    title: "Sovereign Multi-Agent Oversight",
+    repository: "sovereign-multi-agent-oversight",
+    language: "Python",
+    text: "A policy compiler, authorization gateway and risk monitor for multi-agent AI systems.",
+  },
+  {
     title: "Privora",
     language: "TypeScript",
     text: "Confidential invoice financing with encrypted invoice fields, sealed offers and escrow settlement.",
@@ -40,7 +46,7 @@ export default function GitHubPage() {
           <a
             className="repo panel"
             key={r.title}
-            href={profile.github + "/" + r.title}
+            href={profile.github + "/" + (r.repository ?? r.title)}
           >
             <FolderGit2 size={23} />
             <div>

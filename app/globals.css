@@ -812,6 +812,14 @@ kbd {
   background: #251e39 url("/covers/privora.svg") center / cover no-repeat;
   color: #bba4e4;
 }
+.art-sovereign-multi-agent-oversight {
+  background: #18232f url("/covers/sovereign-multi-agent-oversight.svg") center / cover no-repeat;
+}
+.art-sovereign-multi-agent-oversight + .cover-label {
+  color: #ffe8bd;
+  border-color: #cda75970;
+  background: #272521;
+}
 .art-spendsmart {
   background: #102d3f url("/covers/spendsmart.svg") center / cover no-repeat;
   color: #76cadd;
@@ -1210,6 +1218,9 @@ kbd {
 }
 .language.TypeScript i {
   background: #2878ac;
+}
+.language.Python i {
+  background: #3776ab;
 }
 .quick-actions {
   margin-bottom: 26px;
